@@ -100,6 +100,6 @@ class GeminiRAG(RAGBase):
 
     def llm(self, prompt):
         response = self.llm_client.interactions.create(
-            model=self.model, input=prompt, system_instructions=self.instructions
+            model=self.model, input=prompt, system_instruction=self.instructions
         )
         return response.output_text
